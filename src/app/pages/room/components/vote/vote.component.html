@@ -1,7 +1,7 @@
 @if (vote) {
     <div class="vote" [class.flipped]="flipped">
         <div class="back"></div>
-        <div class="front" [class.front-corporate]="corporate()">
+        <div class="front" [ngClass]="companyClass()">
             <div class="front-content d-flex justify-content-center align-items-center">
                 <div class="value">{{ vote.value | optionRenderer }}</div>
                 @if (initials()) {

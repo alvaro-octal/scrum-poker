@@ -47,9 +47,13 @@
         font-size: 42px;
     }
 
-    &.front-corporate {
+    &.company-1 {
         background: rgb(1, 125, 197);
         background: linear-gradient(135deg, rgba(1, 125, 197, 1) 0%, rgba(235, 1, 141, 1) 100%);
+    }
+
+    &.company-2 {
+        background: #33cc58;
     }
 
     padding: 4px;
