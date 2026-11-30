@@ -1,3 +1,10 @@
 /* You can add global styles to this file, and also import other style files */
 
 @use '../node_modules/bootstrap/scss/bootstrap';
+
+// Force light mode regardless of the OS/browser prefers-color-scheme setting
+:root,
+:host {
+    color-scheme: light;
+    --shadow-strength: 1;
+}
